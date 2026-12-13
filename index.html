@@ -801,7 +801,8 @@ const n = npcs[i];
 if (n.attackCd > 0) n.attackCd -= dt;
 if (n.role === 'angry_driver') {
 n.chaseTimer -= dt;
-if (n.chaseTimer <= 0) {
+if (n.chase
+Timer <= 0) {
 n.role = 'civilian';
 showToast('Водитель устал гнаться и отстал');
 continue;
